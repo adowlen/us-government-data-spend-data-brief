@@ -1,0 +1,105 @@
+PRE-FLIGHT AUDIT - The Data Collection Bill (2026-12-21)
+Script: code/pull_and_build.py (pull + compute + audit in one run).
+
+Check 1 - ALFIN level identity (state + local == combined), exact:
+  FY2024 E23: 53,847,187 + 44,965,373 == 98,812,560 -> True
+  FY2024 E29: 11,183,819 + 38,796,706 == 49,980,525 -> True
+  FY2024 F23: 1,131,976 + 1,077,593 == 2,209,569 -> True
+  E23 2014: 24,766,647 + 16,817,098 == 41,583,745 -> True
+  E23 2017: 28,072,177 + 18,932,036 == 47,004,213 -> True
+  E23 2019: 29,339,078 + 20,384,099 == 49,723,177 -> True
+  E23 2020: 29,834,137 + 20,829,420 == 50,663,557 -> True
+  E23 2021: 31,658,781 + 21,897,298 == 53,556,079 -> True
+  E23 2022: 57,377,092 + 39,890,689 == 97,267,781 -> True
+  E23 2024: 53,847,187 + 44,965,373 == 98,812,560 -> True
+  RESULT: PASS
+
+Check 2 - E23 combined vs research-pass control values (same primary files):
+  2014: computed 41,583,745 | control 41,583,745 | match True
+  2017: computed 47,004,213 | control 47,004,213 | match True
+  2019: computed 49,723,177 | control 49,723,177 | match True
+  2020: computed 50,663,557 | control 50,663,557 | match True
+  2021: computed 53,556,079 | control 53,556,079 | match True
+  2022: computed 97,267,781 | control 97,267,781 | match True
+  2024: computed 98,812,560 | control 98,812,560 | match True
+  RESULT: PASS
+
+Check 3 - Spot-check: FY2024 DAT microdata, E23 summed over the 50 state-
+government unit records vs the published level-2 estimate:
+  state-government units found: 50; E23 records summed: 50
+  microdata sum: 53,847,187 thousand | published level-2: 53,847,187 thousand | match: True
+  RESULT: PASS
+
+Check 4 - COG-E March 2022 control totals vs the published summary report
+(Census of Governments, Survey of Public Employment & Payroll Summary
+Report: 2022, report E22-COG-SPEP):
+  total employees: computed 19,180,051 | published 19.2 million
+  full-time employees: computed 14,921,207 | published 14.9 million
+  part-time employees: computed 4,258,844 | published 4.3 million
+  total March payroll: computed $94.454B | published $94.4B
+  full-time March payroll: computed $87.528B | published $87.5B
+  state FT employees: computed 3,826,413 | published 3.8 million
+  local FT employees: computed 11,094,794 | published 11.1 million
+  RESULT: PASS (complete-enumeration sums reproduce the published controls)
+
+Check 5 - Sentinel / blank handling and Counters (COG-E unit file):
+  numeric fields: non-numeric or blank text parses to 0 and is counted, never dropped silently.
+  function-023 records with zero FT employees and zero FT payroll: 10,960 (kept in sums as recorded)
+  unit-type Counter (all records): {'0': 1044, '1': 38906, '2': 143409, '3': 67737, '4': 58315, '5': 40448}
+  function codes present: 33 distinct codes; 023 records: 27,720; 000 records: 79,255
+  polarity: no sentinel-based filter is used anywhere in this build; the only
+  categorical selections are item codes E23/E29/F23 (finance) and function codes
+  000/023/029 (employment), each an explicit code from the source documentation.
+  RESULT: PASS
+
+Check 6 - FTE method transparency (Census payroll method):
+  Headline FTE applies the payroll method to the level aggregates:
+  FTE = FT_emp + PT_payroll / (FT_payroll / FT_emp).
+  023 state: FTE = 166,944
+  023 local: FTE = 248,663
+  023 combined: FTE = 415,592
+  Variants computed in the research pass for function 023 combined:
+  aggregate form (used here) 415,592; unit-level form with part-time-only
+  units converted at the level rate 416,529 (0.2 percent higher); unit-level
+  form counting part-time-only units at 1.0 FTE each 435,013 (rejected: a
+  part-time township treasurer is not a full-time-equivalent). Employees and
+  payroll are direct sums of the complete enumeration and do not depend on
+  this choice.
+  RESULT: PASS
+
+Check 7 - Numerator/denominator unit agreement for every derived figure:
+  e23 changes: $ thousands / $ thousands, same item, same level, stated years.
+  e23 per day: FY2024 $ / 365 days.
+  finadmin shares: persons / persons and FTE / FTE, same file (COG-E March 2022), same level set.
+  payroll share: annualized March 2022 payroll $ / FY2022 E23 $ (same year pairing, labeled derived).
+  No figure mixes the ALFIN dollar basis with the ASPEP person basis in one rate.
+  RESULT: PASS
+
+Check 8 - Why census-year (2022) employment sums, not ASPEP 2024 raw sums:
+  ASPEP 2024 is a sample survey; its published function tables are served
+  only through data.census.gov (no downloadable primary table file), and its
+  unit file requires estimation weights. Horvitz-Thompson weighting of the
+  2024 unit file (1 / probability of selection) reproduces the published
+  control totals only approximately (total employees 20.12M computed vs
+  19.9M published; FT 15.60M vs 15.4M), so 2024 function figures computed
+  here would be approximations. The 2022 Census of Governments employment
+  file is a complete enumeration: its sums ARE the population values and
+  reproduce the published controls exactly (Check 4). Employment figures
+  in this brief are therefore dated March 2022 and labeled as such.
+  RESULT: PASS (method choice recorded; no approximated figure is printed as measured)
+
+Check 9 - Series break (methods check, category/definition change):
+  Census, 'Summary of Content Changes for 2022 State and Local Government
+  Finance Surveys': from FY2022, governments' contributions to their own
+  social insurance trust funds are counted as current expenditure - 'There
+  will be a one-time series break for most expenditure categories.' E23 rose
+  81.6 percent FY2021 to FY2022 while all other functions rose 4-23 percent.
+  The brief compares only within the current basis (2022 to 2024) and shows
+  the pre-2022 segment separately, labeled, never spliced. The exact
+  mechanism of E23's outsized break is not asserted.
+  RESULT: PASS
+
+Join hygiene: no dataset join is performed in this build. Figures from
+different bases (ALFIN FY dollars; COG-E March 2022 persons and March
+payroll; counted outputs) are never combined in one rate except the single
+labeled derived pairing in Check 7, and every chart prints its basis.

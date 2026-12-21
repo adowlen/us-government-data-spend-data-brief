@@ -1,0 +1,209 @@
+{
+  "alfin_fy2024_thousands_usd": {
+    "E23": {
+      "1": 98812560,
+      "2": 53847187,
+      "3": 44965373
+    },
+    "E29": {
+      "1": 49980525,
+      "2": 11183819,
+      "3": 38796706
+    },
+    "F23": {
+      "1": 2209569,
+      "2": 1131976,
+      "3": 1077593
+    }
+  },
+  "alfin_fy2024_billions_usd": {
+    "E23": {
+      "combined": 98.81,
+      "state": 53.85,
+      "local": 44.97
+    },
+    "E29": {
+      "combined": 49.98,
+      "state": 11.18,
+      "local": 38.8
+    },
+    "F23": {
+      "combined": 2.21,
+      "state": 1.13,
+      "local": 1.08
+    }
+  },
+  "alfin_e23_trend_thousands_usd": {
+    "2014": {
+      "combined_k": 41583745,
+      "state_k": 24766647,
+      "local_k": 16817098
+    },
+    "2017": {
+      "combined_k": 47004213,
+      "state_k": 28072177,
+      "local_k": 18932036
+    },
+    "2019": {
+      "combined_k": 49723177,
+      "state_k": 29339078,
+      "local_k": 20384099
+    },
+    "2020": {
+      "combined_k": 50663557,
+      "state_k": 29834137,
+      "local_k": 20829420
+    },
+    "2021": {
+      "combined_k": 53556079,
+      "state_k": 31658781,
+      "local_k": 21897298
+    },
+    "2022": {
+      "combined_k": 97267781,
+      "state_k": 57377092,
+      "local_k": 39890689
+    },
+    "2024": {
+      "combined_k": 98812560,
+      "state_k": 53847187,
+      "local_k": 44965373
+    }
+  },
+  "employment_coge_march2022": {
+    "023": {
+      "state": {
+        "ft_employees": 164097,
+        "pt_employees": 7256,
+        "employees": 171353,
+        "ft_payroll_march_usd": 990268922,
+        "pt_payroll_march_usd": 17180935,
+        "payroll_march_usd": 1007449857,
+        "fte_payroll_method": 166944,
+        "payroll_annualized_usd_derived": 12089398284
+      },
+      "local": {
+        "ft_employees": 238317,
+        "pt_employees": 44094,
+        "employees": 282411,
+        "ft_payroll_march_usd": 1429602077,
+        "pt_payroll_march_usd": 62062487,
+        "payroll_march_usd": 1491664564,
+        "fte_payroll_method": 248663,
+        "payroll_annualized_usd_derived": 17899974768
+      },
+      "combined": {
+        "ft_employees": 402414,
+        "pt_employees": 51350,
+        "employees": 453764,
+        "ft_payroll_march_usd": 2419870999,
+        "pt_payroll_march_usd": 79243422,
+        "payroll_march_usd": 2499114421,
+        "fte_payroll_method": 415592,
+        "payroll_annualized_usd_derived": 29989373052
+      }
+    },
+    "029": {
+      "state": {
+        "ft_employees": 47318,
+        "pt_employees": 7757,
+        "employees": 55075,
+        "ft_payroll_march_usd": 287819547,
+        "pt_payroll_march_usd": 16517509,
+        "payroll_march_usd": 304337056,
+        "fte_payroll_method": 50034,
+        "payroll_annualized_usd_derived": 3652044672
+      },
+      "local": {
+        "ft_employees": 203871,
+        "pt_employees": 167235,
+        "employees": 371106,
+        "ft_payroll_march_usd": 1212037791,
+        "pt_payroll_march_usd": 126245804,
+        "payroll_march_usd": 1338283595,
+        "fte_payroll_method": 225106,
+        "payroll_annualized_usd_derived": 16059403140
+      },
+      "combined": {
+        "ft_employees": 251189,
+        "pt_employees": 174992,
+        "employees": 426181,
+        "ft_payroll_march_usd": 1499857338,
+        "pt_payroll_march_usd": 142763313,
+        "payroll_march_usd": 1642620651,
+        "fte_payroll_method": 275098,
+        "payroll_annualized_usd_derived": 19711447812
+      }
+    },
+    "000": {
+      "state": {
+        "ft_employees": 3826413,
+        "pt_employees": 1441638,
+        "employees": 5268051,
+        "ft_payroll_march_usd": 24395444220,
+        "pt_payroll_march_usd": 2465816062,
+        "payroll_march_usd": 26861260282,
+        "fte_payroll_method": 4213175,
+        "payroll_annualized_usd_derived": 322335123384
+      },
+      "local": {
+        "ft_employees": 11094794,
+        "pt_employees": 2817206,
+        "employees": 13912000,
+        "ft_payroll_march_usd": 63132823157,
+        "pt_payroll_march_usd": 4460300298,
+        "payroll_march_usd": 67593123455,
+        "fte_payroll_method": 11878635,
+        "payroll_annualized_usd_derived": 811117481460
+      },
+      "combined": {
+        "ft_employees": 14921207,
+        "pt_employees": 4258844,
+        "employees": 19180051,
+        "ft_payroll_march_usd": 87528267377,
+        "pt_payroll_march_usd": 6926116360,
+        "payroll_march_usd": 94454383737,
+        "fte_payroll_method": 16101923,
+        "payroll_annualized_usd_derived": 1133452604844
+      }
+    }
+  },
+  "governments_in_coge2022_employment_file": 79256,
+  "derived": {
+    "e23_change_2022_2024_combined_pct": 1.6,
+    "e23_change_2022_2024_state_pct": -6.2,
+    "e23_change_2022_2024_local_pct": 12.7,
+    "e23_change_2014_2021_old_basis_pct": 28.8,
+    "e23_per_day_fy2024_usd": 270719342,
+    "e23_state_share_fy2024_pct": 54.5,
+    "e23_local_share_fy2024_pct": 45.5,
+    "finadmin_employee_share_of_all_gov_pct": 2.37,
+    "finadmin_fte_share_of_all_gov_pct": 2.58,
+    "finadmin_payroll_annualized_share_of_fy2022_e23_pct": 30.8
+  },
+  "output_side_counted_2026_12_21": {
+    "datagov_catalog_datasets": 341778,
+    "datagov_method": "Count published in the metrics chart embedded on the data.gov homepage (www.data.gov), page updated Mon, 21 Dec 2026 05:00:30 GMT; read 2026-12-21. The legacy CKAN API endpoint no longer answers; the catalog search API returns no total.",
+    "state_cdo_positions": "41 of 56 states and territories",
+    "state_cdo_method": "Beeck Center (Georgetown University) State Chief Data Officer Tracker, via 'The State of State Digital Transformation', Digital Government Hub, accessed 2026-12-21: '73% (41/56) states or territories have established a chief data officer position'.",
+    "what_works_cities_certified": 104,
+    "what_works_cities_assessed_since_2017": 700,
+    "wwc_method": "Results for America / Bloomberg Philanthropies What Works Cities Certification announcement, January 2026: 104 cities in the Americas have achieved Certification since 2017; 700 cities have submitted assessments.",
+    "gao_evidence_act_report": "GAO-24-106982 (August 2024), Evidence-Based Policymaking: Agencies Need Additional Guidance to Assess Their Capacity",
+    "gao_finding": "Content analysis of 23 agencies' first Evidence Act capacity assessments (published 2022, six years after the Act's 2019 enactment framework began). Agency officials reported it was challenging to identify all evidence-building activities because they are dispersed around their agencies; GAO found variation in what agencies assessed and how, and made two recommendations to OMB.",
+    "machine_readable_catalog": {
+      "published_briefs": 57,
+      "meta_analyses": 5,
+      "individual_analyses": 52,
+      "cities": [
+        "Denver",
+        "Nashville"
+      ],
+      "weeks": 10,
+      "window": "2026-10-12 to 2026-12-21",
+      "operators": 1,
+      "data_acquisition_cost_usd": 0,
+      "method": "Counted from the live Machine Readable catalog (adowlen.github.io/machine-readable) on 2026-12-21: 57 brief cards (5 meta-analyses, 52 individual analyses), before this brief."
+    }
+  }
+}

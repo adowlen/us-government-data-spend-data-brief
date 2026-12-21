@@ -1,0 +1,25 @@
+{
+  "datagov_catalog_datasets": 341778,
+  "datagov_method": "Count published in the metrics chart embedded on the data.gov homepage (www.data.gov), page updated Mon, 21 Dec 2026 05:00:30 GMT; read 2026-12-21. The legacy CKAN API endpoint no longer answers; the catalog search API returns no total.",
+  "state_cdo_positions": "41 of 56 states and territories",
+  "state_cdo_method": "Beeck Center (Georgetown University) State Chief Data Officer Tracker, via 'The State of State Digital Transformation', Digital Government Hub, accessed 2026-12-21: '73% (41/56) states or territories have established a chief data officer position'.",
+  "what_works_cities_certified": 104,
+  "what_works_cities_assessed_since_2017": 700,
+  "wwc_method": "Results for America / Bloomberg Philanthropies What Works Cities Certification announcement, January 2026: 104 cities in the Americas have achieved Certification since 2017; 700 cities have submitted assessments.",
+  "gao_evidence_act_report": "GAO-24-106982 (August 2024), Evidence-Based Policymaking: Agencies Need Additional Guidance to Assess Their Capacity",
+  "gao_finding": "Content analysis of 23 agencies' first Evidence Act capacity assessments (published 2022, six years after the Act's 2019 enactment framework began). Agency officials reported it was challenging to identify all evidence-building activities because they are dispersed around their agencies; GAO found variation in what agencies assessed and how, and made two recommendations to OMB.",
+  "machine_readable_catalog": {
+    "published_briefs": 57,
+    "meta_analyses": 5,
+    "individual_analyses": 52,
+    "cities": [
+      "Denver",
+      "Nashville"
+    ],
+    "weeks": 10,
+    "window": "2026-10-12 to 2026-12-21",
+    "operators": 1,
+    "data_acquisition_cost_usd": 0,
+    "method": "Counted from the live Machine Readable catalog (adowlen.github.io/machine-readable) on 2026-12-21: 57 brief cards (5 meta-analyses, 52 individual analyses), before this brief."
+  }
+}

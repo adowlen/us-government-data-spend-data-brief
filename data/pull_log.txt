@@ -1,0 +1,13 @@
+ALFIN 2014: member 14statetypepu.txt from 2014_unit.zip
+ALFIN 2017: /tmp/census_pull/2017_Individual_Unit_File/17statetypepu.txt (cache) sha256=69240419550772bc2aa98c958851bf1338c1b746bc3b53d098cdb10c7e8ca2b4
+ALFIN 2019: downloaded https://www2.census.gov/programs-surveys/gov-finances/tables/2019/2019_Individual_Unit_File.zip (4907770 bytes) sha256=cceced1d67c66ca4c9f67f2d6a64f568e7d8f2a17c731f607c8da23fcdbf88da
+ALFIN 2019: member 19statetypepu.txt from fin_2019.zip
+ALFIN 2020: downloaded https://www2.census.gov/programs-surveys/gov-finances/tables/2020/2020_Individual_Unit_File.zip (4923104 bytes) sha256=0f6f1511dffbf62419f64426ac6284a5186699affbc2201a3ff7ddd3b3f428f3
+ALFIN 2020: member 20statetypepu.txt from fin_2020.zip
+ALFIN 2021: downloaded https://www2.census.gov/programs-surveys/gov-finances/tables/2021/2021_Individual_Unit_File.zip (4915294 bytes) sha256=dae63fdb3917de5195eb793c5401594c4c6dafb55ee099ca7075efcee96a7caa
+ALFIN 2021: member 21statetypepu.txt from fin_2021.zip
+ALFIN 2022: /tmp/census_pull/2022_Individual_Unit_File/2022_Individual_Unit_files/22statetypepu.txt (cache) sha256=c6b7e9dbbe6db22b946ee5d278d62e56950073856a550eb9b7f862f515cebd26
+ALFIN 2024: /tmp/census_pull/iuf24/2024_Individual_Unit_Files/24statetypepu.txt (cache) sha256=5a02f39c3bffe92e6eab7d34a3eab6c0b15c06eab6d52beaa74fe80b3ae6e1e5
+COG-E 2022 unit file: /tmp/census_pull/coge22/22empst.txt sha256=2889dbb4ba8248b1847f64006cec73ca7064942352d5dad1a14bd7d8b43af66a
+COG-E 2022 unit directory: /tmp/census_pull/coge22/22empid.txt sha256=7c088abfc202812ce23d93d27e839ae856819321aba96138bf3046ad862990a9
+COG-E source: https://www2.census.gov/programs-surveys/apes/tables/2022/2022%20COG-E%20Individual%20Unit%20Files.zip
